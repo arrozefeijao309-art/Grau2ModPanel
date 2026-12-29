@@ -1,0 +1,1 @@
+﻿-keep class com.nyx.grau2mod.** { *; }
